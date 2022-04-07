@@ -1,8 +1,8 @@
 # Useful Alexa Commands
 
-***"Alexa, good morning"*** will give you a nice morning briefing to start your day.
-***"Alexa, weather briefing"*** will give you just the weather briefing instead of the entire morning briefing.
-***"Alexa, good night"*** turns off all lights except upstairs bathroom nightlight, and sets all Echo Dots to Do Not Disturb mode
+- ***"Alexa, good morning"*** will give you a nice morning briefing to start your day.
+- ***"Alexa, weather briefing"*** will give you just the weather briefing instead of the entire morning briefing.
+- ***"Alexa, good night"*** turns off all lights except upstairs bathroom nightlight, and sets all Echo Dots to Do Not Disturb mode
 
 # Lighting
 
