@@ -1,5 +1,6 @@
 # Dashboard Tabs
 
+![Room Tabs](https://imgur.com/a/PbkUfwU)
 There are 3 tabs after the Home tab, one for each floor of the house. In those tabs, there is a card for each room on that floor.
 
 # Cards
