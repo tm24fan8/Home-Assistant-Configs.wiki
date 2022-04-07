@@ -6,7 +6,11 @@ There are 3 tabs after the Home tab, one for each floor of the house. In those t
 
 # Cards
 
+![Room Cards](https://i.imgur.com/BosQNmO.png)
+
 On the dashboard cards for each room, there is a large icon at the top of the card with a dimmer around it. Click once to turn the lights on in that room, click again to turn them off. If you ***double tap*** the icon, it will reset the lights to their default state (adaptive lighting, in most cases).
+
+If there are any fans or other smartplug devices in a room, they will generally be on these cards as well.
 
 There is a dropdown box for each room as well. These control the scenes, basically saved light settings for that room. Selecting ***"Reset"*** in the dropdown will do the same thing as the ***double tap*** mentioned above.
 
