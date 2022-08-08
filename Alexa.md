@@ -10,4 +10,4 @@
 You can call for lights on or off by saying "{name of room} lights on/off"
 Example: "Alexa, living room lights on"
 
-You can call scenes by saying "Alexa, tell Nerd Home to set {room} to {scene}. This is a work in progress and I hope to improve it as time allows.
+You can call scenes by saying "Alexa, tell Nerd Home to set {room} to {scene}". This is a work in progress and I hope to improve it as time allows.
