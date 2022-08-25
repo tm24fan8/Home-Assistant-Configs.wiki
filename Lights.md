@@ -2,7 +2,7 @@
 
 ![Room Tabs](https://i.imgur.com/9XlAd0E.png)
 
-There are 5 tabs after the Home tab. One for each floor of the house, one for global scenes (or, things that do stuff in multiple parts of the house), and one for climate control.
+There are 5 tabs after the Home tab. One for each floor of the house, one for global scenes (or, things that do stuff in multiple parts of the house), and one for [climate](https://github.com/tm24fan8/Home-Assistant-Configs/wiki/Climate) control.
 
 ## Room Cards
 
