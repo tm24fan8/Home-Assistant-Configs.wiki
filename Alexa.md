@@ -10,4 +10,6 @@
 You can call for lights on or off by saying "{name of room} lights on/off"
 Example: "Alexa, living room lights on"
 
+If you are in a room with an Echo Dot, and you want to control the lights in that same room, all you have to say is "Alexa, lights on" or "Alexa, lights off" and it will only change that room.
+
 You can call scenes by saying "Alexa, tell Nerd Home to set {room} to {scene}". This is a work in progress and I hope to improve it as time allows.
