@@ -91,7 +91,7 @@ Additionally, rooms with color bulbs and/or multiple lights may have other scene
 - Overhead Nightlight
 - Wall Nightlight
 
-## Multiroom Scenes
+## Global/Multiroom Scenes
 
 These scenes will control multiple rooms and/or areas of the house. These are generally called with [Alexa](https://github.com/tm24fan8/Home-Assistant-Configs/wiki/Alexa#lighting) but most of them have UI buttons as well on the Global Scenes tab.
 
