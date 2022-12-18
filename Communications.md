@@ -1,4 +1,4 @@
-# TTS and Notifications
+# Communications
 
 This will go through some of the text-to-speech functions, announcements, briefings, notifications, and other communications options.
 
