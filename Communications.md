@@ -31,3 +31,9 @@ TODO: add screenshot examples of notifications
 ![Report System](https://i.imgur.com/u3ByH8i.png)
 
 This tab will allow you to send *New Ideas* or *Bug Reports* directly to my Todoist board where I keep track of what I'm currently working on. This is a good way to make sure I don't forget the thing you want me to do.
+
+## Housewide Announcements
+
+![Announcements](https://i.imgur.com/ii5yADX.png)
+
+This card can be found on the Global Scenes tab. This gives you premade TTS announcements that you can play to the entire house. I will add more as I think of them. If you have any ideas, please feel free to let me know.
